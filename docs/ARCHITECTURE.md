@@ -23,12 +23,12 @@ flowchart LR
 
 ## 3. Componentes
 
-| Componente | Responsabilidade | Tecnologia | Pasta (proposta) |
-|---|---|---|---|
-| Site | Páginas públicas | Next.js | `frontend/` |
-| API | Entregar só o conteúdo publicado | Django REST Framework | `backend/` |
-| Painel | Editar, revisar e aprovar o conteúdo | Painel administrativo do Django (proposta) | `backend/` |
-| Banco de dados | Guardar o conteúdo | PostgreSQL | |
+| Componente     | Responsabilidade                     | Tecnologia                                 | Pasta (proposta) |
+| -------------- | ------------------------------------ | ------------------------------------------ | ---------------- |
+| Site           | Páginas públicas                     | Next.js, TailwindCSS                       | `frontend/`      |
+| API            | Entregar só o conteúdo publicado     | Django REST Framework                      | `backend/`       |
+| Painel         | Editar, revisar e aprovar o conteúdo | Painel administrativo do Django (proposta) | `backend/`       |
+| Banco de dados | Guardar o conteúdo                   | PostgreSQL                                 |                  |
 
 ## 4. Fluxo de Dados
 
@@ -59,18 +59,18 @@ erDiagram
     DISCIPLINA ||--o{ AULA : ocorre_em
 ```
 
-| Entidade | O que guarda |
-|---|---|
-| Curso | Nome e dados gerais. O primeiro é o TSI |
-| PPC | Versão do projeto pedagógico, como 2019 ou 2026 |
-| Matriz | Turno e duração |
+| Entidade       | O que guarda                                                      |
+| -------------- | ----------------------------------------------------------------- |
+| Curso          | Nome e dados gerais. O primeiro é o TSI                           |
+| PPC            | Versão do projeto pedagógico, como 2019 ou 2026                   |
+| Matriz         | Turno e duração                                                   |
 | Item da matriz | Período, modalidade e requisitos de uma disciplina naquela matriz |
-| Disciplina | Texto e ementa |
-| Campus | Nome e dados do campus. O primeiro é Canguaretama |
-| Oferta | O curso num campus |
-| Turma | Grupo de alunos que segue uma matriz |
-| Professor | Nome, e-mail institucional e Lattes |
-| Aula | Dia, hora e sala |
+| Disciplina     | Texto e ementa                                                    |
+| Campus         | Nome e dados do campus. O primeiro é Canguaretama                 |
+| Oferta         | O curso num campus                                                |
+| Turma          | Grupo de alunos que segue uma matriz                              |
+| Professor      | Nome, e-mail institucional e Lattes                               |
+| Aula           | Dia, hora e sala                                                  |
 
 - A matriz é um dado da turma. Outro campus pode usar a noturna sem mudança no código.
 - Período e requisitos ficam no item da matriz, porque a mesma disciplina muda de período conforme a matriz.
