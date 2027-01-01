@@ -33,14 +33,14 @@ Os termos usados aqui estão no [glossário](../GLOSSARY.md).
 
 ### 2.1 O que entra na primeira versão
 
-| Página | O que mostra |
-|---|---|
-| Início | Mostra que tecnologia vai além de programar e leva a cada curso cadastrado |
-| Curso | Uma página por curso e campus, com ficha, matriz por semestre, disciplinas por área e link para o PPC |
-| Disciplinas | Lista de cada curso, com filtro, e uma página para cada disciplina |
-| Professores | Quem são, o que ensinam e como falar com eles |
-| Horários | A grade de cada turma no semestre |
-| Contatos | Coordenação de cada curso e campus |
+| Página      | O que mostra                                                                                          |
+| ----------- | ----------------------------------------------------------------------------------------------------- |
+| Início      | Mostra que tecnologia vai além de programar e leva a cada curso cadastrado                            |
+| Curso       | Uma página por curso e campus, com ficha, matriz por semestre, disciplinas por área e link para o PPC |
+| Disciplinas | Lista de cada curso, com filtro, e uma página para cada disciplina                                    |
+| Professores | Quem são, o que ensinam e como falar com eles                                                         |
+| Horários    | A grade de cada turma no semestre                                                                     |
+| Contatos    | Coordenação de cada curso e campus                                                                    |
 
 Há também um painel, só para quem edita o conteúdo.
 
@@ -50,31 +50,31 @@ O trabalho começa pelo conteúdo do PPC do TSI: disciplinas, matriz e o que cad
 
 O diagrama e as trilhas estão decididos para a segunda versão. As outras ideias não têm ordem definida. Nenhuma deve ser construída agora, mas o MVP não pode impedi-las.
 
-| Ideia | Por que espera |
-|---|---|
-| Dados de outros cursos e campi | A estrutura já nasce pronta (R11). Falta definir quais entram, com a coordenação de cada um |
-| Texto próprio das disciplinas, em linguagem de aluno | Ficou sem data. Até lá, a página mostra a ementa e os conteúdos do PPC |
-| Diagrama de cada curso e trilhas | O diagrama pede um desenho próprio para celular, e as trilhas precisam da validação de professores |
-| Materiais gratuitos por disciplina | Exige a curadoria de dezenas de listas, em dois idiomas |
-| TCCs e projetos integradores | A seção está decidida, mas depende de reunir os trabalhos e a autorização dos autores |
-| Ex-alunos de destaque | Exige a autorização de cada pessoa (LGPD) |
-| Eventos, notícias e editais | Exigem alguém publicando toda semana |
-| Orientações sobre trancamento e outros procedimentos | As regras precisam ser conferidas com a secretaria acadêmica |
-| Pós-graduações por trilha | Dependem das trilhas |
-| Chatbot | Depende de haver conteúdo aprovado para consultar |
-| Levantamento de optativas | O formulário de pesquisa com alunos já pergunta isso |
-| Integração com o SUAP e com o site do NIC | O acesso que o IFRN oferece ainda não é conhecido |
-| Comunidades de tecnologia | Simples de fazer, mas não resolve o problema central |
+| Ideia                                                | Por que espera                                                                                     |
+| ---------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| Dados de outros cursos e campi                       | A estrutura já nasce pronta (R11). Falta definir quais entram, com a coordenação de cada um        |
+| Texto próprio das disciplinas, em linguagem de aluno | Ficou sem data. Até lá, a página mostra a ementa e os conteúdos do PPC                             |
+| Diagrama de cada curso e trilhas                     | O diagrama pede um desenho próprio para celular, e as trilhas precisam da validação de professores |
+| Materiais gratuitos por disciplina                   | Exige a curadoria de dezenas de listas, em dois idiomas                                            |
+| TCCs e projetos integradores                         | A seção está decidida, mas depende de reunir os trabalhos e a autorização dos autores              |
+| Ex-alunos de destaque                                | Exige a autorização de cada pessoa (LGPD)                                                          |
+| Eventos, notícias e editais                          | Exigem alguém publicando toda semana                                                               |
+| Orientações sobre trancamento e outros procedimentos | As regras precisam ser conferidas com a secretaria acadêmica                                       |
+| Pós-graduações por trilha                            | Dependem das trilhas                                                                               |
+| Chatbot                                              | Depende de haver conteúdo aprovado para consultar                                                  |
+| Levantamento de optativas                            | O formulário de pesquisa com alunos já pergunta isso                                               |
+| Integração com o SUAP e com o site do NIC            | O acesso que o IFRN oferece ainda não é conhecido                                                  |
+| Comunidades de tecnologia                            | Simples de fazer, mas não resolve o problema central                                               |
 
 ### 2.3 Usuários
 
-| Perfil | O que procura | Entra com conta? |
-|---|---|---|
-| Futuro aluno | Entender os cursos e a área antes de escolher | Não |
-| Aluno | Disciplinas, professores, horários e contatos | Não |
-| Egresso | Informações dos cursos e, nas próximas versões, pós-graduações | Não |
-| Quem edita o conteúdo | Corrigir textos e atualizar dados | Sim, no painel |
-| Coordenador de cada curso | Aprovar o conteúdo do seu curso antes da publicação | Sim, no painel |
+| Perfil                    | O que procura                                                  | Entra com conta? |
+| ------------------------- | -------------------------------------------------------------- | ---------------- |
+| Futuro aluno              | Entender os cursos e a área antes de escolher                  | Não              |
+| Aluno                     | Disciplinas, professores, horários e contatos                  | Não              |
+| Egresso                   | Informações dos cursos e, nas próximas versões, pós-graduações | Não              |
+| Quem edita o conteúdo     | Corrigir textos e atualizar dados                              | Sim, no painel   |
+| Coordenador de cada curso | Aprovar o conteúdo do seu curso antes da publicação            | Sim, no painel   |
 
 O tipo de conta de quem edita ainda está **a definir**.
 
@@ -89,42 +89,42 @@ O tipo de conta de quem edita ainda está **a definir**.
 
 ### 2.5 Dependências
 
-| Pergunta em aberto | O que trava | Enquanto não há resposta |
-|---|---|---|
-| O PPC do TSI de 2026 foi aprovado, e por qual ato? | Publicar matriz e disciplinas do TSI | Desenvolver e homologar com os dados marcados como não confirmados |
-| Quem aprova o conteúdo geral do portal, que não é de um curso só? | Publicar a página inicial | Proposta: o coordenador do TSI aprova enquanto houver só um curso |
-| Quais cursos e campi entram depois do TSI de Canguaretama? | Nada na primeira versão | Testar com um segundo curso fictício |
-| Ainda há turmas do TSI no PPC de 2019? | Horários completos | Proposta: mostrar a grade dessas turmas só com o nome da disciplina |
-| O data center aceita Docker? Qual será o endereço, e quem publica? | Publicação | Desenvolver com Docker, sem prender a aplicação a ele |
-| Quais são os dados de professores, horários e contatos, e quem os atualiza a cada semestre? | Professores, horários e contatos | Estrutura pronta, com dados fictícios identificados |
-| Como medir se deu certo? | Avaliar o MVP | Usar as medidas propostas na seção 7 |
+| Pergunta em aberto                                                                          | O que trava                          | Enquanto não há resposta                                            |
+| ------------------------------------------------------------------------------------------- | ------------------------------------ | ------------------------------------------------------------------- |
+| O PPC do TSI de 2026 foi aprovado, e por qual ato?                                          | Publicar matriz e disciplinas do TSI | Desenvolver e homologar com os dados marcados como não confirmados  |
+| Quem aprova o conteúdo geral do portal, que não é de um curso só?                           | Publicar a página inicial            | Proposta: o coordenador do TSI aprova enquanto houver só um curso   |
+| Quais cursos e campi entram depois do TSI de Canguaretama?                                  | Nada na primeira versão              | Testar com um segundo curso fictício                                |
+| Ainda há turmas do TSI no PPC de 2019?                                                      | Horários completos                   | Proposta: mostrar a grade dessas turmas só com o nome da disciplina |
+| O data center aceita Docker? Qual será o endereço, e quem publica?                          | Publicação                           | Desenvolver com Docker, sem prender a aplicação a ele               |
+| Quais são os dados de professores, horários e contatos, e quem os atualiza a cada semestre? | Professores, horários e contatos     | Estrutura pronta, com dados fictícios identificados                 |
+| Como medir se deu certo?                                                                    | Avaliar o MVP                        | Usar as medidas propostas na seção 7                                |
 
 ## 3. Requisitos Funcionais
 
-| ID | Requisito | Pronto quando | Origem |
-|---|---|---|---|
-| R1 | **Início:** apresenta a área de TI e os cursos cadastrados, com entrada para cada um | Do início, o visitante chega a uma disciplina em até dois cliques | Proposta |
-| R2 | **Curso:** uma página por curso e campus, com turno, duração, carga horária, forma de ingresso, matriz por semestre, disciplinas por área (como programação, dados, redes e gestão) e PPC | A matriz de cada curso soma a mesma carga horária do PPC dele | Proposta |
-| R3 | **Lista de disciplinas:** de cada curso, com filtro por nome, semestre e área | Buscar "logica", sem acento, encontra Introdução à Lógica e Programação | Decidido |
-| R4 | **Página da disciplina:** o que aborda, para que serve, pré-requisitos com link, carga horária, professor e ementa oficial | A página mostra a ementa e os conteúdos do PPC e tem um campo pronto para o texto em linguagem de aluno | Decidido |
-| R5 | **Professores:** nome, disciplinas do semestre, e-mail institucional e Lattes | Nenhum dado pessoal, como celular ou matrícula, aparece no site ou na API | Decidido |
-| R6 | **Horários:** grade por turma, com dia, hora, disciplina, professor e sala | A grade é legível num celular de 360 px e mostra a que semestre se refere | Decidido |
-| R7 | **Contatos:** coordenação de cada curso e campus, com e-mail, telefone, endereço e horário de atendimento | Os dados conferem com a fonte oficial na data da publicação | Decidido |
-| R8 | **Painel de edição:** o painel administrativo do Django, em português | Alguém do NIC que não programa corrige um texto e troca um professor sem ajuda | Proposta |
-| R9 | **Aprovação:** o conteúdo passa por rascunho, em revisão e publicado. Só o coordenador do curso, ou quem ele autorizar, publica o conteúdo daquele curso | Um rascunho não aparece no site nem na API, e fica registrado quem aprovou e quando | Decidido |
-| R10 | **Fonte e data:** toda página mostra de onde veio o dado e quando foi atualizado. O que falta aparece como "ainda não publicado" | Nenhuma página tem dado sem fonte, inventado ou de exemplo | Proposta |
-| R11 | **Vários cursos e campi:** cadastrados pelo painel; o TSI de Canguaretama é o primeiro | Um segundo curso fictício, em outro campus, aparece no início e tem páginas próprias no ambiente de teste, sem mudar o código, e nenhuma página traz TSI ou Canguaretama fixos no código | Decidido |
+| ID  | Requisito                                                                                                                                                                                 | Pronto quando                                                                                                                                                                            | Origem   |
+| --- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| R1  | **Início:** apresenta a área de TI e os cursos cadastrados, com entrada para cada um                                                                                                      | Do início, o visitante chega a uma disciplina em até dois cliques                                                                                                                        | Decidido |
+| R2  | **Curso:** uma página por curso e campus, com turno, duração, carga horária, forma de ingresso, matriz por semestre, disciplinas por área (como programação, dados, redes e gestão) e PPC | A matriz de cada curso soma a mesma carga horária do PPC dele                                                                                                                            | Decidido |
+| R3  | **Lista de disciplinas:** de cada curso, com filtro por nome, semestre e área                                                                                                             | Buscar "logica", sem acento, encontra Introdução à Lógica e Programação                                                                                                                  | Decidido |
+| R4  | **Página da disciplina:** o que aborda, para que serve, pré-requisitos com link, carga horária, professor e ementa oficial                                                                | A página mostra a ementa e os conteúdos do PPC e tem um campo pronto para o texto em linguagem de aluno                                                                                  | Decidido |
+| R5  | **Professores:** nome, disciplinas do semestre, e-mail institucional e Lattes                                                                                                             | Nenhum dado pessoal, como celular ou matrícula, aparece no site ou na API                                                                                                                | Decidido |
+| R6  | **Horários:** grade por turma, com dia, hora, disciplina, professor e sala                                                                                                                | A grade é legível num celular de 360 px e mostra a que semestre se refere                                                                                                                | Decidido |
+| R7  | **Contatos:** coordenação de cada curso e campus, com e-mail, telefone, endereço e horário de atendimento                                                                                 | Os dados conferem com a fonte oficial na data da publicação                                                                                                                              | Decidido |
+| R8  | **Painel de edição:** o painel administrativo do Django, em português                                                                                                                     | Alguém do NIC que não programa corrige um texto e troca um professor sem ajuda                                                                                                           | Decidido |
+| R9  | **Aprovação:** o conteúdo passa por rascunho, em revisão e publicado. Só o coordenador do curso, ou quem ele autorizar, publica o conteúdo daquele curso                                  | Um rascunho não aparece no site nem na API, e fica registrado quem aprovou e quando                                                                                                      | Decidido |
+| R10 | **Fonte e data:** toda página mostra de onde veio o dado e quando foi atualizado. O que falta aparece como "ainda não publicado"                                                          | Nenhuma página tem dado sem fonte, inventado ou de exemplo                                                                                                                               | Decidido |
+| R11 | **Vários cursos e campi:** cadastrados pelo painel; o TSI de Canguaretama é o primeiro                                                                                                    | Um segundo curso fictício, em outro campus, aparece no início e tem páginas próprias no ambiente de teste, sem mudar o código, e nenhuma página traz TSI ou Canguaretama fixos no código | Decidido |
 
 O teste do R10 vale para a produção. Nos outros ambientes, dados fictícios são permitidos, desde que identificados.
 
 ## 4. Requisitos Não Funcionais
 
-| ID | Requisito | Pronto quando | Origem |
-|---|---|---|---|
-| R12 | **Celular e acessibilidade:** telas pensadas primeiro para celular, no nível AA das WCAG 2.2 | Dá para usar tudo só com o teclado, e a verificação automática não acusa erro grave | Proposta |
-| R13 | **Busca no Google:** páginas prontas no servidor, com título, descrição e mapa do site | O texto da disciplina aparece com o JavaScript desligado | Proposta |
-| R14 | **Continuidade:** README, Docker e registro das decisões em `docs/` | Alguém do NIC roda o projeto do zero seguindo só o README | Decidido |
-| R15 | **Cópia de segurança:** diária, do banco de dados | Uma cópia foi restaurada com sucesso antes da publicação | Proposta |
+| ID  | Requisito                                                                                    | Pronto quando                                                                       | Origem   |
+| --- | -------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | -------- |
+| R12 | **Celular e acessibilidade:** telas pensadas primeiro para celular, no nível AA das WCAG 2.2 | Dá para usar tudo só com o teclado, e a verificação automática não acusa erro grave | Decidido |
+| R13 | **Busca no Google:** páginas prontas no servidor, com título, descrição e mapa do site       | O texto da disciplina aparece com o JavaScript desligado                            | Decidido |
+| R14 | **Continuidade:** README, Docker e registro das decisões em `docs/`                          | Alguém do NIC roda o projeto do zero seguindo só o README                           | Decidido |
+| R15 | **Cópia de segurança:** diária, do banco de dados                                            | Uma cópia foi restaurada com sucesso antes da publicação                            | Deciddo  |
 
 ## 5. Histórias de Usuário
 
@@ -139,22 +139,22 @@ Exemplos para orientar os testes. Eles não criam requisitos novos: o critério 
 
 ### De todo o portal
 
-| Regra | Origem |
-|---|---|
-| Nada vai para produção sem passar pela homologação | Decidido |
+| Regra                                                                      | Origem   |
+| -------------------------------------------------------------------------- | -------- |
+| Nada vai para produção sem passar pela homologação                         | Decidido |
 | O coordenador de cada curso dá a aprovação final do conteúdo daquele curso | Decidido |
-| TCCs e projetos integradores variam por curso | Decidido |
-| Nenhum dado de um curso é inventado. O que não tem fonte fica pendente | Decidido |
-| Perfis e TCCs só são publicados com a autorização da pessoa | Proposta |
+| TCCs e projetos integradores variam por curso                              | Decidido |
+| Nenhum dado de um curso é inventado. O que não tem fonte fica pendente     | Decidido |
+| Perfis e TCCs só são publicados com a autorização da pessoa                | Decidido |
 
 ### Do TSI de Canguaretama, o primeiro curso
 
-| Regra | Origem |
-|---|---|
+| Regra                                                              | Origem   |
+| ------------------------------------------------------------------ | -------- |
 | O PPC de 2026 só é publicado depois de confirmada a aprovação dele | Decidido |
-| O PPC de 2019 não é tratado como vigente | Decidido |
-| A matriz é a diurna de 5 semestres | Decidido |
-| O PPC de 2026 não prevê TCC | Decidido |
+| O PPC de 2019 não é tratado como vigente                           | Decidido |
+| A matriz é a diurna de 5 semestres                                 | Decidido |
+| O PPC de 2026 não prevê TCC                                        | Decidido |
 
 ## 7. Como Medir
 
@@ -166,10 +166,10 @@ Exemplos para orientar os testes. Eles não criam requisitos novos: o critério 
 
 ## 8. Aprovações
 
-| O que foi aprovado | Papel | Data |
-|---|---|---|
+| O que foi aprovado                                                                    | Papel                    | Data       |
+| ------------------------------------------------------------------------------------- | ------------------------ | ---------- |
 | Diagrama e trilhas na segunda versão, visitantes sem login e publicação em 04/02/2027 | Responsável pelo projeto | 30/12/2026 |
-| Textos em linguagem de aluno depois, sem data | Responsável pelo projeto | 30/12/2026 |
+| Textos em linguagem de aluno depois, sem data                                         | Responsável pelo projeto | 30/12/2026 |
 | Testes automáticos, conferência da API, revisão por outro agente e proteção de senhas | Responsável pelo projeto | 30/12/2026 |
-| Portal para vários cursos de TI, começando pelo TSI de Canguaretama | Responsável pelo projeto | 30/12/2026 |
-| Itens marcados como Proposta | Responsável pelo projeto | Pendente |
+| Portal para vários cursos de TI, começando pelo TSI de Canguaretama                   | Responsável pelo projeto | 30/12/2026 |
+| Itens marcados como Proposta                                                          | Responsável pelo projeto | 31/12/2026 |
