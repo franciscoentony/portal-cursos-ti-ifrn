@@ -12,8 +12,8 @@ O portal é para vários cursos de TI e vários campi. **O TSI do campus Canguar
 
 ### 1.2 Origem de cada requisito
 
-- **Decidido:** o requisito foi definido pelo responsável pelo projeto. Os detalhes e o teste de aceite são proposta.
-- **Proposta:** o requisito inteiro ainda precisa do ok do responsável.
+- **Decidido:** o responsável pelo projeto aceitou o requisito e o teste de aceite dele.
+- **Proposta:** ainda precisa do ok do responsável. Hoje nada neste documento está assim.
 
 ### 1.3 Referências
 
@@ -89,15 +89,15 @@ O tipo de conta de quem edita ainda está **a definir**.
 
 ### 2.5 Dependências
 
-| Pergunta em aberto                                                                          | O que trava                          | Enquanto não há resposta                                            |
-| ------------------------------------------------------------------------------------------- | ------------------------------------ | ------------------------------------------------------------------- |
-| O PPC do TSI de 2026 foi aprovado, e por qual ato?                                          | Publicar matriz e disciplinas do TSI | Desenvolver e homologar com os dados marcados como não confirmados  |
-| Quem aprova o conteúdo geral do portal, que não é de um curso só?                           | Publicar a página inicial            | Proposta: o coordenador do TSI aprova enquanto houver só um curso   |
-| Quais cursos e campi entram depois do TSI de Canguaretama?                                  | Nada na primeira versão              | Testar com um segundo curso fictício                                |
-| Ainda há turmas do TSI no PPC de 2019?                                                      | Horários completos                   | Proposta: mostrar a grade dessas turmas só com o nome da disciplina |
-| O data center aceita Docker? Qual será o endereço, e quem publica?                          | Publicação                           | Desenvolver com Docker, sem prender a aplicação a ele               |
-| Quais são os dados de professores, horários e contatos, e quem os atualiza a cada semestre? | Professores, horários e contatos     | Estrutura pronta, com dados fictícios identificados                 |
-| Como medir se deu certo?                                                                    | Avaliar o MVP                        | Usar as medidas propostas na seção 7                                |
+| Pergunta em aberto                                                                          | O que trava                          | Enquanto não há resposta                                                               |
+| ------------------------------------------------------------------------------------------- | ------------------------------------ | -------------------------------------------------------------------------------------- |
+| O PPC do TSI de 2026 foi aprovado, e por qual ato?                                          | Publicar matriz e disciplinas do TSI | Desenvolver e homologar com os dados marcados como não confirmados                     |
+| Quem aprova o conteúdo geral do portal, que não é de um curso só?                           | Publicar a página inicial            | Decidido: o coordenador do TSI aprova enquanto houver só um curso. Falta a confirmação |
+| Quais cursos e campi entram depois do TSI de Canguaretama?                                  | Nada na primeira versão              | Testar com um segundo curso fictício                                                   |
+| Ainda há turmas do TSI no PPC de 2019?                                                      | Horários completos                   | Decidido: mostrar a grade dessas turmas só com o nome da disciplina                    |
+| O data center aceita Docker? Qual será o endereço, e quem publica?                          | Publicação                           | Desenvolver com Docker, sem prender a aplicação a ele                                  |
+| Quais são os dados de professores, horários e contatos, e quem os atualiza a cada semestre? | Professores, horários e contatos     | Estrutura pronta, com dados fictícios identificados                                    |
+| Como medir se deu certo?                                                                    | Avaliar o MVP                        | Usar as medidas da seção 7                                                             |
 
 ## 3. Requisitos Funcionais
 
@@ -124,7 +124,7 @@ O teste do R10 vale para a produção. Nos outros ambientes, dados fictícios s�
 | R12 | **Celular e acessibilidade:** telas pensadas primeiro para celular, no nível AA das WCAG 2.2 | Dá para usar tudo só com o teclado, e a verificação automática não acusa erro grave | Decidido |
 | R13 | **Busca no Google:** páginas prontas no servidor, com título, descrição e mapa do site       | O texto da disciplina aparece com o JavaScript desligado                            | Decidido |
 | R14 | **Continuidade:** README, Docker e registro das decisões em `docs/`                          | Alguém do NIC roda o projeto do zero seguindo só o README                           | Decidido |
-| R15 | **Cópia de segurança:** diária, do banco de dados                                            | Uma cópia foi restaurada com sucesso antes da publicação                            | Deciddo  |
+| R15 | **Cópia de segurança:** diária, do banco de dados                                            | Uma cópia foi restaurada com sucesso antes da publicação                            | Decidido |
 
 ## 5. Histórias de Usuário
 
@@ -158,7 +158,7 @@ Exemplos para orientar os testes. Eles não criam requisitos novos: o critério 
 
 ## 7. Como Medir
 
-**Proposta.** O MVP não consegue provar, em poucas semanas, que aumentou o interesse pelos cursos. Três medidas cabem no prazo:
+**Decidido.** O MVP não consegue provar, em poucas semanas, que aumentou o interesse pelos cursos. Três medidas cabem no prazo:
 
 1. **As pessoas encontram o que procuram:** quatro de cinco candidatos ou calouros completam, em até dois minutos cada, tarefas como "descubra o que se aprende em Banco de Dados".
 2. **O conteúdo está completo:** todas as disciplinas obrigatórias com conteúdo no PPC estão publicadas com o conteúdo aprovado.
@@ -172,4 +172,10 @@ Exemplos para orientar os testes. Eles não criam requisitos novos: o critério 
 | Textos em linguagem de aluno depois, sem data                                         | Responsável pelo projeto | 30/12/2026 |
 | Testes automáticos, conferência da API, revisão por outro agente e proteção de senhas | Responsável pelo projeto | 30/12/2026 |
 | Portal para vários cursos de TI, começando pelo TSI de Canguaretama                   | Responsável pelo projeto | 30/12/2026 |
-| Itens marcados como Proposta                                                          | Responsável pelo projeto | 31/12/2026 |
+| Requisitos R1, R2, R8, R10, R12, R13 e R15, que eram proposta                         | Responsável pelo projeto | 31/12/2026 |
+| Testes de aceite de R1 a R15                                                          | Responsável pelo projeto | 31/12/2026 |
+| Publicar perfis e TCCs só com a autorização da pessoa                                 | Responsável pelo projeto | 31/12/2026 |
+| Medidas de sucesso da seção 7                                                         | Responsável pelo projeto | 31/12/2026 |
+| Turmas do PPC de 2019 só com o nome da disciplina nos horários                        | Responsável pelo projeto | 31/12/2026 |
+| Coordenador do TSI aprova o conteúdo geral enquanto houver só um curso                | Responsável pelo projeto | 31/12/2026 |
+| Confirmação do item anterior                                                          | Coordenador do TSI       | Pendente   |
